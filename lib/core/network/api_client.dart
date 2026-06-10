@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
 
-import '../../core.dart';
+import '../core.dart';
 
 class ApiClient {
   final Dio _dio;

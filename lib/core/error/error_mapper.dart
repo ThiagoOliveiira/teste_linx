@@ -4,7 +4,7 @@ import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:sqflite/sqlite_api.dart';
 
-import '../../core.dart';
+import '../core.dart';
 
 AppError mapToAppError(Object e) {
   if (e is AppError) return e;
