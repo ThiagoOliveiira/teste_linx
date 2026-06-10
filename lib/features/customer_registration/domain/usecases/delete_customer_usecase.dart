@@ -7,7 +7,6 @@ class DeleteCustomerUseCase {
   DeleteCustomerUseCase(this.repository);
 
   Future<void> call(String id) async {
-    // Usando seu AppError para manter a consistência arquitetural
     if (id.trim().isEmpty) {
       throw const AppError(AppErrorType.unknown, message: 'ID inválido para exclusão.');
     }

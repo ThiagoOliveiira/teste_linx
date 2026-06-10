@@ -7,7 +7,6 @@ class SaveCustomerUseCase {
   SaveCustomerUseCase(this.repository);
 
   Future<void> call(CustomerEntity customer) async {
-    // Usando seu AppError para manter o padrão de mensagens do app
     if (customer.name.trim().isEmpty) {
       throw const AppError(AppErrorType.unknown, message: 'O nome do cliente é obrigatório.');
     }
