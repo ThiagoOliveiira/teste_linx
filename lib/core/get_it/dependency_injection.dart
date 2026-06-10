@@ -24,7 +24,6 @@ Future<void> initDependencyInjection() async {
   sl.registerLazySingleton(() => GetCustomersUseCase(sl()));
   sl.registerLazySingleton(() => DeleteCustomerUseCase(sl()));
 
-  // // // 5. Cubits (Usamos factory para gerar uma nova instância sempre que entrarmos na tela)
   // sl.registerFactory(() => CustomerListCubit(getCustomersUseCase: sl(), deleteCustomerUseCase: sl()));
   // sl.registerFactory(() => CustomerFormCubit(getAddressByCepUseCase: sl(), saveCustomerUseCase: sl()));
 }

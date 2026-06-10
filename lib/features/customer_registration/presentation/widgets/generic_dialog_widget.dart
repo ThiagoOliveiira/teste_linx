@@ -3,14 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../presentation.dart';
 
-Future<T?> showGenericDialog<T>({
-  required BuildContext context,
-  required String title,
-  required Widget content,
-  String? buttonText,
-  VoidCallback? onConfirm, // Ajustado de onCancel para onConfirm
-  IconData? icon,
-}) {
+Future<T?> showGenericDialog<T>({required BuildContext context, required String title, required Widget content, String? buttonText, VoidCallback? onConfirm, IconData? icon}) {
   return showDialog<T>(context: context, barrierDismissible: false, builder: (_) => DsGenericDialogComponent(title: title, content: content, buttonText: buttonText, onConfirm: onConfirm, icon: icon));
 }
 

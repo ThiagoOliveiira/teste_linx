@@ -15,7 +15,6 @@ class CustomerModel extends CustomerEntity {
     );
   }
 
-  // Permite converter uma Entidade pura vinda do Domain em um Model de dados
   factory CustomerModel.fromEntity(CustomerEntity entity) {
     return CustomerModel(id: entity.id, name: entity.name, address: entity.address);
   }

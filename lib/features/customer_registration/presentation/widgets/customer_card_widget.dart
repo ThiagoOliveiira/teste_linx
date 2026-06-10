@@ -17,25 +17,15 @@ class CustomerCardWidget extends StatelessWidget {
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       decoration: BoxDecoration(
         color: theme.colorScheme.surface,
-        borderRadius: BorderRadius.circular(16), // Bordas arredondadas modernas
-        border: Border.all(
-          color: Colors.grey.shade200, // Linha sutil de contorno
-          width: 1,
-        ),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withOpacity(0.02), // Sombra extremamente leve
-            blurRadius: 10,
-            offset: const Offset(0, 4),
-          ),
-        ],
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: Colors.grey.shade200, width: 1),
+        boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.02), blurRadius: 10, offset: const Offset(0, 4))],
       ),
       child: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Ícone com as iniciais ou um avatar minimalista do cliente
             Container(
               width: 44,
               height: 44,
@@ -44,7 +34,6 @@ class CustomerCardWidget extends StatelessWidget {
             ),
             const SizedBox(width: 16),
 
-            // Informações do Cliente (Ocupa o espaço restante)
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -55,7 +44,6 @@ class CustomerCardWidget extends StatelessWidget {
                   Text('${customer.address.city} - ${customer.address.state}', style: TextStyle(fontSize: 14, color: theme.colorScheme.secondary)),
                   const SizedBox(height: 8),
 
-                  // Badge estilizado para o CEP
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                     decoration: BoxDecoration(color: Colors.grey.shade100, borderRadius: BorderRadius.circular(6)),
@@ -65,7 +53,6 @@ class CustomerCardWidget extends StatelessWidget {
               ),
             ),
 
-            // Coluna Lateral de Ações (Edit / Delete)
             Column(
               mainAxisAlignment: MainAxisAlignment.start,
               children: [

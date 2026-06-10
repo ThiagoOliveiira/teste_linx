@@ -29,7 +29,7 @@ class CustomerListCubit extends Cubit<CustomerListState> {
   Future<void> deleteCustomer(String id) async {
     try {
       await deleteCustomerUseCase(id);
-      await loadCustomers(); // Atualiza a lista após deletar
+      await loadCustomers();
     } catch (e) {
       if (e is AppError) {
         emit(CustomerListError(e.userMessage));
