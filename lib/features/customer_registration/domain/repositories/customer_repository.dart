@@ -1,4 +1,4 @@
-import '../../features.dart';
+import '../domain.dart';
 
 abstract class CustomerRepository {
   Future<AddressEntity> getAddressByCep(String cep);

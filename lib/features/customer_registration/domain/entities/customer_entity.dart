@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
 
-import '../../features.dart';
+import '../domain.dart';
 
 class CustomerEntity extends Equatable {
   final String? id;

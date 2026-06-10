@@ -1,4 +1,4 @@
-import '../../features.dart';
+import '../domain.dart';
 
 class GetCustomersUseCase {
   final CustomerRepository repository;

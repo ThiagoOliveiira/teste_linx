@@ -1,5 +1,5 @@
-import '../../../core/core.dart';
-import '../../features.dart';
+import '../../../../core/core.dart';
+import '../domain.dart';
 
 class GetAddressByCepUseCase {
   final CustomerRepository repository;
